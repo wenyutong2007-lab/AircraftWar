@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui version="4.0">
+  <class>Feedback</class>
+  <widget class="QDialog" name="Feedback">
+    <property name="geometry">
+      <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>520</width>
+        <height>326</height>
+      </rect>
+    </property>
+    <property name="windowTitle">
+      <string>Feedback</string>
+    </property>
+    <layout class="QVBoxLayout" name="content">
+      <property name="spacing">
+        <number>14</number>
+      </property>
+      <item>
+        <widget class="QLabel" name="heading">
+          <property name="text">
+            <string>GIVE FEEDBACK</string>
+          </property>
+        </widget>
+      </item>
+      <item>
+        <widget class="QLabel" name="hint">
+          <property name="text">
+            <string>Saved locally in Documents / AircraftWar / Feedback.</string>
+          </property>
+        </widget>
+      </item>
+      <item>
+        <widget class="QPlainTextEdit" name="message">
+          <property name="placeholderText">
+            <string>Write your feedback here…</string>
+          </property>
+          <property name="tabChangesFocus">
+            <bool>true</bool>
+          </property>
+        </widget>
+      </item>
+      <item>
+        <layout class="QHBoxLayout" name="actions">
+          <property name="spacing">
+            <number>14</number>
+          </property>
+          <item>
+            <widget class="QPushButton" name="cancel">
+              <property name="text">
+                <string>CANCEL</string>
+              </property>
+              <property name="autoDefault">
+                <bool>false</bool>
+              </property>
+            </widget>
+          </item>
+          <item>
+            <widget class="QPushButton" name="save">
+              <property name="text">
+                <string>SAVE TXT</string>
+              </property>
+              <property name="enabled">
+                <bool>false</bool>
+              </property>
+              <property name="autoDefault">
+                <bool>false</bool>
+              </property>
+            </widget>
+          </item>
+        </layout>
+      </item>
+    </layout>
+  </widget>
+  <resources/>
+  <connections/>
+</ui>

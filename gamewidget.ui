@@ -1,0 +1,545 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+  <class>GameWidget</class>
+  <widget class="QWidget" name="GameWidget">
+    <property name="geometry">
+      <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>1440</width>
+        <height>900</height>
+      </rect>
+    </property>
+    <property name="windowTitle">
+      <string>AircraftWar</string>
+    </property>
+    <widget class="QStackedWidget" name="pages">
+      <property name="geometry">
+        <rect>
+          <x>0</x>
+          <y>0</y>
+          <width>1440</width>
+          <height>900</height>
+        </rect>
+      </property>
+      <property name="frameShape">
+        <enum>QFrame::NoFrame</enum>
+      </property>
+      <property name="currentIndex">
+        <number>0</number>
+      </property>
+      <widget class="QWidget" name="menuPage">
+        <widget class="QLabel" name="titleLabel">
+          <property name="geometry">
+            <rect>
+              <x>100</x>
+              <y>242</y>
+              <width>1240</width>
+              <height>144</height>
+            </rect>
+          </property>
+          <property name="font">
+            <font>
+              <family>Consolas</family>
+              <pointsize>79</pointsize>
+              <bold>true</bold>
+            </font>
+          </property>
+          <property name="text">
+            <string>AIRCRAFT WAR</string>
+          </property>
+          <property name="alignment">
+            <set>Qt::AlignCenter</set>
+          </property>
+        </widget>
+        <widget class="QPushButton" name="startButton">
+          <property name="geometry">
+            <rect>
+              <x>478</x>
+              <y>480</y>
+              <width>483</width>
+              <height>115</height>
+            </rect>
+          </property>
+          <property name="enabled">
+            <bool>true</bool>
+          </property>
+          <property name="font">
+            <font>
+              <family>Consolas</family>
+              <pointsize>32</pointsize>
+              <bold>true</bold>
+            </font>
+          </property>
+          <property name="text">
+            <string>START GAME</string>
+          </property>
+        </widget>
+        <widget class="QLabel" name="helpLabel">
+          <property name="geometry">
+            <rect>
+              <x>70</x>
+              <y>630</y>
+              <width>1300</width>
+              <height>48</height>
+            </rect>
+          </property>
+          <property name="font">
+            <font>
+              <family>Consolas</family>
+              <pointsize>17</pointsize>
+              <bold>false</bold>
+            </font>
+          </property>
+          <property name="text">
+            <string>MOVE  WASD / ARROWS     FIRE  SPACE     BEACON  E</string>
+          </property>
+          <property name="alignment">
+            <set>Qt::AlignCenter</set>
+          </property>
+        </widget>
+      </widget>
+      <widget class="QWidget" name="playPage">
+        <widget class="QLabel" name="scoreLabel">
+          <property name="geometry">
+            <rect>
+              <x>41</x>
+              <y>27</y>
+              <width>250</width>
+              <height>25</height>
+            </rect>
+          </property>
+          <property name="font">
+            <font>
+              <family>Consolas</family>
+              <pointsize>15</pointsize>
+              <bold>true</bold>
+            </font>
+          </property>
+          <property name="text">
+            <string>SCORE 0000</string>
+          </property>
+          <property name="alignment">
+            <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+          </property>
+        </widget>
+        <widget class="QLabel" name="beaconLabel">
+          <property name="geometry">
+            <rect>
+              <x>42</x>
+              <y>72</y>
+              <width>222</width>
+              <height>22</height>
+            </rect>
+          </property>
+          <property name="font">
+            <font>
+              <family>Consolas</family>
+              <pointsize>12</pointsize>
+              <bold>true</bold>
+            </font>
+          </property>
+          <property name="text">
+            <string>BEACON 0/3</string>
+          </property>
+          <property name="alignment">
+            <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+          </property>
+        </widget>
+        <widget class="QPushButton" name="pauseButton">
+          <property name="geometry">
+            <rect>
+              <x>1349</x>
+              <y>32</y>
+              <width>59</width>
+              <height>57</height>
+            </rect>
+          </property>
+          <property name="enabled">
+            <bool>true</bool>
+          </property>
+          <property name="font">
+            <font>
+              <family>Consolas</family>
+              <pointsize>20</pointsize>
+              <bold>true</bold>
+            </font>
+          </property>
+          <property name="text">
+            <string>II</string>
+          </property>
+          <property name="toolTip">
+            <string>Pause  (Esc)</string>
+          </property>
+          <property name="focusPolicy">
+            <enum>Qt::NoFocus</enum>
+          </property>
+          <property name="accessibleName">
+            <string>Pause</string>
+          </property>
+        </widget>
+        <widget class="QWidget" name="pauseLayer">
+          <property name="geometry">
+            <rect>
+              <x>0</x>
+              <y>0</y>
+              <width>1440</width>
+              <height>900</height>
+            </rect>
+          </property>
+          <widget class="QLabel" name="pauseTitle">
+            <property name="geometry">
+              <rect>
+                <x>250</x>
+                <y>180</y>
+                <width>940</width>
+                <height>108</height>
+              </rect>
+            </property>
+            <property name="font">
+              <font>
+                <family>Consolas</family>
+                <pointsize>58</pointsize>
+                <bold>true</bold>
+              </font>
+            </property>
+            <property name="text">
+              <string>PAUSED</string>
+            </property>
+            <property name="alignment">
+              <set>Qt::AlignCenter</set>
+            </property>
+          </widget>
+          <widget class="QFrame" name="pausePanel">
+            <property name="geometry">
+              <rect>
+                <x>381</x>
+                <y>318</y>
+                <width>679</width>
+                <height>380</height>
+              </rect>
+            </property>
+            <property name="frameShape">
+              <enum>QFrame::NoFrame</enum>
+            </property>
+            <widget class="QPushButton" name="resumeButton">
+              <property name="geometry">
+                <rect>
+                  <x>40</x>
+                  <y>34</y>
+                  <width>599</width>
+                  <height>104</height>
+                </rect>
+              </property>
+              <property name="enabled">
+                <bool>true</bool>
+              </property>
+              <property name="font">
+                <font>
+                  <family>Consolas</family>
+                  <pointsize>32</pointsize>
+                  <bold>true</bold>
+                </font>
+              </property>
+              <property name="text">
+                <string>RESUME</string>
+              </property>
+            </widget>
+            <widget class="QPushButton" name="feedbackButton">
+              <property name="geometry">
+                <rect>
+                  <x>35</x>
+                  <y>162</y>
+                  <width>311</width>
+                  <height>80</height>
+                </rect>
+              </property>
+              <property name="enabled">
+                <bool>true</bool>
+              </property>
+              <property name="font">
+                <font>
+                  <family>Consolas</family>
+                  <pointsize>19</pointsize>
+                  <bold>true</bold>
+                </font>
+              </property>
+              <property name="text">
+                <string>GIVE FEEDBACK</string>
+              </property>
+              <property name="toolTip">
+                <string>Save feedback to a local text file</string>
+              </property>
+            </widget>
+            <widget class="QPushButton" name="restartButton">
+              <property name="geometry">
+                <rect>
+                  <x>366</x>
+                  <y>162</y>
+                  <width>278</width>
+                  <height>80</height>
+                </rect>
+              </property>
+              <property name="enabled">
+                <bool>true</bool>
+              </property>
+              <property name="font">
+                <font>
+                  <family>Consolas</family>
+                  <pointsize>21</pointsize>
+                  <bold>true</bold>
+                </font>
+              </property>
+              <property name="text">
+                <string>RESTART</string>
+              </property>
+            </widget>
+            <widget class="QPushButton" name="optionsButton">
+              <property name="geometry">
+                <rect>
+                  <x>35</x>
+                  <y>265</y>
+                  <width>311</width>
+                  <height>80</height>
+                </rect>
+              </property>
+              <property name="enabled">
+                <bool>true</bool>
+              </property>
+              <property name="font">
+                <font>
+                  <family>Consolas</family>
+                  <pointsize>21</pointsize>
+                  <bold>true</bold>
+                </font>
+              </property>
+              <property name="text">
+                <string>OPTIONS</string>
+              </property>
+              <property name="toolTip">
+                <string>Adjust difficulty, movement and fire rate</string>
+              </property>
+            </widget>
+            <widget class="QPushButton" name="exitButton">
+              <property name="geometry">
+                <rect>
+                  <x>366</x>
+                  <y>265</y>
+                  <width>278</width>
+                  <height>80</height>
+                </rect>
+              </property>
+              <property name="enabled">
+                <bool>true</bool>
+              </property>
+              <property name="font">
+                <font>
+                  <family>Consolas</family>
+                  <pointsize>21</pointsize>
+                  <bold>true</bold>
+                </font>
+              </property>
+              <property name="text">
+                <string>EXIT</string>
+              </property>
+              <property name="toolTip">
+                <string>Return to the main menu</string>
+              </property>
+            </widget>
+          </widget>
+        </widget>
+      </widget>
+      <widget class="QWidget" name="overPage">
+        <widget class="QLabel" name="overTitle">
+          <property name="geometry">
+            <rect>
+              <x>120</x>
+              <y>150</y>
+              <width>1200</width>
+              <height>125</height>
+            </rect>
+          </property>
+          <property name="font">
+            <font>
+              <family>Consolas</family>
+              <pointsize>62</pointsize>
+              <bold>true</bold>
+            </font>
+          </property>
+          <property name="text">
+            <string>GAME OVER</string>
+          </property>
+          <property name="alignment">
+            <set>Qt::AlignCenter</set>
+          </property>
+        </widget>
+        <widget class="QFrame" name="resultPanel">
+          <property name="geometry">
+            <rect>
+              <x>311</x>
+              <y>339</y>
+              <width>818</width>
+              <height>194</height>
+            </rect>
+          </property>
+          <property name="frameShape">
+            <enum>QFrame::NoFrame</enum>
+          </property>
+          <widget class="QLabel" name="roundLabel">
+            <property name="geometry">
+              <rect>
+                <x>18</x>
+                <y>20</y>
+                <width>382</width>
+                <height>52</height>
+              </rect>
+            </property>
+            <property name="font">
+              <font>
+                <family>Consolas</family>
+                <pointsize>20</pointsize>
+                <bold>true</bold>
+              </font>
+            </property>
+            <property name="text">
+              <string>SCORE</string>
+            </property>
+            <property name="alignment">
+              <set>Qt::AlignCenter</set>
+            </property>
+          </widget>
+          <widget class="QLabel" name="bestLabel">
+            <property name="geometry">
+              <rect>
+                <x>418</x>
+                <y>20</y>
+                <width>382</width>
+                <height>52</height>
+              </rect>
+            </property>
+            <property name="font">
+              <font>
+                <family>Consolas</family>
+                <pointsize>20</pointsize>
+                <bold>true</bold>
+              </font>
+            </property>
+            <property name="text">
+              <string>BEST</string>
+            </property>
+            <property name="alignment">
+              <set>Qt::AlignCenter</set>
+            </property>
+          </widget>
+          <widget class="QLabel" name="roundValue">
+            <property name="geometry">
+              <rect>
+                <x>16</x>
+                <y>70</y>
+                <width>385</width>
+                <height>96</height>
+              </rect>
+            </property>
+            <property name="font">
+              <font>
+                <family>Consolas</family>
+                <pointsize>46</pointsize>
+                <bold>true</bold>
+              </font>
+            </property>
+            <property name="text">
+              <string>0000</string>
+            </property>
+            <property name="alignment">
+              <set>Qt::AlignCenter</set>
+            </property>
+          </widget>
+          <widget class="QLabel" name="bestValue">
+            <property name="geometry">
+              <rect>
+                <x>417</x>
+                <y>70</y>
+                <width>385</width>
+                <height>96</height>
+              </rect>
+            </property>
+            <property name="font">
+              <font>
+                <family>Consolas</family>
+                <pointsize>46</pointsize>
+                <bold>true</bold>
+              </font>
+            </property>
+            <property name="text">
+              <string>0000</string>
+            </property>
+            <property name="alignment">
+              <set>Qt::AlignCenter</set>
+            </property>
+          </widget>
+          <widget class="QFrame" name="divider">
+            <property name="geometry">
+              <rect>
+                <x>408</x>
+                <y>28</y>
+                <width>2</width>
+                <height>138</height>
+              </rect>
+            </property>
+            <property name="frameShape">
+              <enum>QFrame::NoFrame</enum>
+            </property>
+          </widget>
+        </widget>
+        <widget class="QPushButton" name="againButton">
+          <property name="geometry">
+            <rect>
+              <x>318</x>
+              <y>591</y>
+              <width>411</width>
+              <height>103</height>
+            </rect>
+          </property>
+          <property name="enabled">
+            <bool>true</bool>
+          </property>
+          <property name="font">
+            <font>
+              <family>Consolas</family>
+              <pointsize>29</pointsize>
+              <bold>true</bold>
+            </font>
+          </property>
+          <property name="text">
+            <string>PLAY AGAIN</string>
+          </property>
+        </widget>
+        <widget class="QPushButton" name="menuButton">
+          <property name="geometry">
+            <rect>
+              <x>770</x>
+              <y>600</y>
+              <width>340</width>
+              <height>80</height>
+            </rect>
+          </property>
+          <property name="enabled">
+            <bool>true</bool>
+          </property>
+          <property name="font">
+            <font>
+              <family>Consolas</family>
+              <pointsize>22</pointsize>
+              <bold>true</bold>
+            </font>
+          </property>
+          <property name="text">
+            <string>MAIN MENU</string>
+          </property>
+        </widget>
+      </widget>
+    </widget>
+  </widget>
+  <resources />
+  <connections />
+</ui>

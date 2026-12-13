@@ -1,0 +1,85 @@
+QStackedWidget#pages {
+    background: transparent;
+    border: none;
+}
+QLabel {
+    color: #fff0c6;
+    background: transparent;
+}
+QLabel#helpLabel, QLabel#beaconLabel, QLabel#bestLabel {
+    color: #80ebde;
+}
+QLabel#bestValue {
+    color: #aefff0;
+}
+QWidget#pauseLayer {
+    background-color: rgba(5, 4, 28, 165);
+}
+QFrame#pausePanel, QFrame#resultPanel {
+    background-color: #151332;
+    border: 3px solid #d660a7;
+    border-radius: 12px;
+}
+QFrame#divider {
+    background-color: #694c76;
+}
+QPushButton {
+    color: #fff1d2;
+    background-color: #252044;
+    border: 2px solid #b482b5;
+    border-radius: 7px;
+    padding: 0;
+}
+QPushButton:hover, QPushButton:focus {
+    background-color: #433258;
+    border-color: #9df9e9;
+}
+QPushButton:pressed {
+    background-color: #513352;
+}
+QPushButton#startButton, QPushButton#resumeButton, QPushButton#againButton {
+    color: #23112f;
+    background-color: #ee85b9;
+    border: 3px solid #ffb9d4;
+}
+QPushButton#startButton:hover, QPushButton#resumeButton:hover, QPushButton#againButton:hover,
+QPushButton#startButton:focus, QPushButton#resumeButton:focus, QPushButton#againButton:focus {
+    background-color: #ffacd0;
+    border-color: #b7fff1;
+}
+QPushButton#startButton:pressed, QPushButton#resumeButton:pressed, QPushButton#againButton:pressed {
+    background-color: #d970a7;
+}
+QPushButton:disabled {
+    color: #ac9dbb;
+    background-color: #211d35;
+    border-color: #554761;
+}
+QToolTip {
+    color: #fff0c6;
+    background-color: #252044;
+    border: 1px solid #b482b5;
+}
+
+QDialog#Options, QDialog#Feedback {
+    background: #151332;
+    border: 2px solid #d660a7;
+}
+QDialog QLabel, QDialog QPushButton, QDialog QComboBox, QDialog QPlainTextEdit {
+    font-size: 15px;
+}
+QLabel#heading { color: #ffabd0; font: bold 27px "Consolas"; padding: 5px; }
+QLabel#hint { color: #80ebde; padding: 4px; }
+QDialog QComboBox, QDialog QPlainTextEdit {
+    background: #090925;
+    color: #fff1d2;
+    border: 1px solid #956996;
+    border-radius: 4px;
+    padding: 7px;
+    selection-background-color: #654168;
+}
+QDialog QComboBox { min-width: 184px; }
+QDialog QComboBox QAbstractItemView { color: #fff1d2; background: #252044; }
+QDialog QPushButton { min-height: 38px; padding: 0 10px; }
+QPushButton#save:enabled { color: #211028; background: #ee85b9; font-weight: bold; }
+QPushButton#save:hover:enabled { background: #ffb9d4; }

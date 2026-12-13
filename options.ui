@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui version="4.0">
+  <class>Options</class>
+  <widget class="QDialog" name="Options">
+    <property name="geometry">
+      <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>520</width>
+        <height>326</height>
+      </rect>
+    </property>
+    <property name="windowTitle">
+      <string>Options</string>
+    </property>
+    <layout class="QVBoxLayout" name="content">
+      <property name="spacing">
+        <number>14</number>
+      </property>
+      <item>
+        <widget class="QLabel" name="heading">
+          <property name="text">
+            <string>OPTIONS</string>
+          </property>
+        </widget>
+      </item>
+      <item>
+        <widget class="QLabel" name="hint">
+          <property name="text">
+            <string>Difficulty changes enemy speed and spawn rate.</string>
+          </property>
+        </widget>
+      </item>
+      <item>
+        <layout class="QHBoxLayout" name="difficultyRow">
+          <property name="spacing">
+            <number>14</number>
+          </property>
+          <item>
+            <widget class="QLabel" name="difficultyLabel">
+              <property name="text">
+                <string>Difficulty</string>
+              </property>
+            </widget>
+          </item>
+          <item>
+            <widget class="QComboBox" name="difficulty">
+              <item>
+                <property name="text">
+                  <string>Easy</string>
+                </property>
+              </item>
+              <item>
+                <property name="text">
+                  <string>Normal</string>
+                </property>
+              </item>
+              <item>
+                <property name="text">
+                  <string>Hard</string>
+                </property>
+              </item>
+            </widget>
+          </item>
+        </layout>
+      </item>
+      <item>
+        <layout class="QHBoxLayout" name="movementRow">
+          <property name="spacing">
+            <number>14</number>
+          </property>
+          <item>
+            <widget class="QLabel" name="movementLabel">
+              <property name="text">
+                <string>Move speed</string>
+              </property>
+            </widget>
+          </item>
+          <item>
+            <widget class="QComboBox" name="movement">
+              <item>
+                <property name="text">
+                  <string>Slow</string>
+                </property>
+              </item>
+              <item>
+                <property name="text">
+                  <string>Normal</string>
+                </property>
+              </item>
+              <item>
+                <property name="text">
+                  <string>Fast</string>
+                </property>
+              </item>
+            </widget>
+          </item>
+        </layout>
+      </item>
+      <item>
+        <layout class="QHBoxLayout" name="fireRateRow">
+          <property name="spacing">
+            <number>14</number>
+          </property>
+          <item>
+            <widget class="QLabel" name="fireRateLabel">
+              <property name="text">
+                <string>Fire rate</string>
+              </property>
+            </widget>
+          </item>
+          <item>
+            <widget class="QComboBox" name="fireRate">
+              <item>
+                <property name="text">
+                  <string>Slow</string>
+                </property>
+              </item>
+              <item>
+                <property name="text">
+                  <string>Normal</string>
+                </property>
+              </item>
+              <item>
+                <property name="text">
+                  <string>Fast</string>
+                </property>
+              </item>
+            </widget>
+          </item>
+        </layout>
+      </item>
+      <item>
+        <layout class="QHBoxLayout" name="actions">
+          <property name="spacing">
+            <number>14</number>
+          </property>
+          <item>
+            <widget class="QPushButton" name="defaults">
+              <property name="text">
+                <string>DEFAULTS</string>
+              </property>
+              <property name="autoDefault">
+                <bool>false</bool>
+              </property>
+            </widget>
+          </item>
+          <item>
+            <widget class="QPushButton" name="cancel">
+              <property name="text">
+                <string>CANCEL</string>
+              </property>
+              <property name="autoDefault">
+                <bool>false</bool>
+              </property>
+            </widget>
+          </item>
+          <item>
+            <widget class="QPushButton" name="save">
+              <property name="text">
+                <string>SAVE</string>
+              </property>
+              <property name="autoDefault">
+                <bool>false</bool>
+              </property>
+            </widget>
+          </item>
+        </layout>
+      </item>
+    </layout>
+  </widget>
+  <resources/>
+  <connections/>
+</ui>

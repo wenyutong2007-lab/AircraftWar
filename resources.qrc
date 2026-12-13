@@ -1,0 +1,14 @@
+<RCC>
+  <qresource prefix="/art">
+    <file alias="background.png">assets/background.png</file>
+    <file alias="border.png">assets/border.png</file>
+    <file alias="player.png">assets/player.png</file>
+    <file alias="enemy.png">assets/enemy.png</file>
+    <file alias="bullet.png">assets/bullet.png</file>
+    <file alias="hit.png">assets/hit.png</file>
+    <file alias="beacon.png">assets/beacon.png</file>
+  </qresource>
+  <qresource prefix="/ui">
+    <file>theme.qss</file>
+  </qresource>
+</RCC>
